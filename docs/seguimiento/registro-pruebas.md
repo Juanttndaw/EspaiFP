@@ -74,3 +74,19 @@ Después de aplicar la corrección se repetirá la prueba para comprobar que el 
 La prueba solamente cambiará a estado **Superada** cuando se obtenga el resultado esperado. Si el problema continúa, permanecerá como **Fallida** hasta que se resuelva.
 
 Este registro se actualizará durante el desarrollo de EspaiFP y permitirá conservar un historial de las comprobaciones realizadas.
+
+## Pruebas F5B - Calendario de disponibilidad
+
+| ID | Prueba | Resultado esperado | Resultado real | Estado |
+|---|---|---|---|---|
+| F5B-01 | Febrero de 2027 | Mostrar 28 días. | El calendario muestra correctamente los 28 días de febrero. | Superada |
+| F5B-02 | Febrero de 2028 | Mostrar 29 días. | El calendario muestra correctamente los 29 días del año bisiesto. | Superada |
+| F5B-03 | Febrero de 2027 | El día 1 aparece en lunes. | El día 1 aparece correctamente en la primera columna, correspondiente al lunes. | Superada |
+| F5B-04 | Agosto de 2027 | El día 1 aparece en domingo. | El día 1 aparece correctamente en la última columna, correspondiente al domingo. | Superada |
+| F5B-05 | Avanzar de diciembre de 2026 a enero de 2027 | Cambia también el año. | La flecha derecha cambia correctamente a enero de 2027. | Superada |
+| F5B-06 | Seleccionar un día completo | No permite seleccionarlo. | El día completo no se selecciona y muestra el mensaje correspondiente. | Superada |
+| F5B-07 | Seleccionar un festivo | No permite seleccionarlo e informa del motivo. | El festivo aparece como no disponible y muestra el motivo del bloqueo. | Superada |
+| F5B-08 | Seleccionar un día pasado | No permite seleccionarlo. | Los días anteriores a la fecha actual aparecen como no disponibles. | Superada |
+| F5B-09 | Seleccionar dos días diferentes | Solo queda seleccionado el último. | Al seleccionar otro día, se elimina la selección anterior. | Superada |
+| F5B-10 | Pasar el ratón por un día seleccionado | No pierde su resaltado. | El día seleccionado mantiene su resaltado azul al pasar el ratón. | Superada |
+
